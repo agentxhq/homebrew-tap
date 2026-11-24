@@ -7,7 +7,7 @@
 class Agentx < Formula
   desc "AgentX multi-agent host daemon"
   homepage "https://www.agentxhq.com/"
-  version "0.195.4"
+  version "0.217.2"
   license "Proprietary"
 
   livecheck do
@@ -16,12 +16,12 @@ class Agentx < Formula
 
   on_macos do
     on_arm do
-      url "https://app.agentxhq.io/releases/agentx-0.195.4-darwin-arm64.tar.gz"
-      sha256 "d029ad0f3051ce80e246beee29e267a1651ac31b71eb45bb52c423666f2b1617"
+      url "https://app.agentxhq.io/releases/agentx-0.217.2-darwin-arm64.tar.gz"
+      sha256 "f54bce1ea503f29633b386adbc73013131b1030db0a73df3ecded4d2d69b7b5d"
     end
     on_intel do
-      url "https://app.agentxhq.io/releases/agentx-0.195.4-darwin-amd64.tar.gz"
-      sha256 "abd0b555b08545be1f134ca3ecc3be604a2018f3b60f6e44a36a914b520d5aa2"
+      url "https://app.agentxhq.io/releases/agentx-0.217.2-darwin-amd64.tar.gz"
+      sha256 "a88a13f203721f36f69670bb332905eb3bca2d15e2fb22cea5bcf5414de89624"
     end
   end
 
